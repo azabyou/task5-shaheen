@@ -1,0 +1,148 @@
+body {
+    margin: 40px;
+}
+.suphead {
+    background-color: #344e41;
+    position: relative;
+    width: 1200px;
+}
+nav {
+    color: #dad7cd;
+    display: inline-block;
+    margin: 0 118px;
+    padding: 5px;
+}
+.sup {
+    background: linear-gradient(to bottom, #588157 0%, #a3b18a 50%, #dad7cd 100%);
+    height: 400px;
+    width: 1200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.sup div {
+    width: 240px;
+    height: 300px;
+    background-color: #d5d3c7;
+    color: #344e41;
+    border-radius: 50px;
+    position: relative;
+}
+.one .bg1 {
+    height: 30%;
+    background-image: url(/Photos/pexels-apollonia-363024912-29279567.jpg);
+    background-size: cover;
+    background-position: 0 -50px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+.sub1 {
+    height: 50%;
+    position: relative;
+}
+.sub1 .ph {
+    height: 90px;
+    width: 90px;
+    background-image: url(/Photos/ChatGPT\ Image\ Apr\ 25\,\ 2026\,\ 06_25_15\ PM.png);
+    background-size: cover;
+    background-position: -10px;
+    border-radius: 50%;
+    position: absolute;
+    border: 1px solid;
+    left: 75px;
+    top: -64px;
+}
+.sub1 h3 {
+    position: absolute;
+    left: 84px;
+    top: 20px;
+}
+.sub1 h4 {
+    position: absolute;
+    left: 55px;
+    top: 45px;
+}
+.sub1 p {
+    position: absolute;
+    left: 35px;
+    top: 80px;
+}
+.two .bg2 {
+    height: 30%;
+    background-image: url(/Photos/pexels-cesar-gaviria-232160-36571389.jpg);
+    background-size: cover;
+    background-position: 0 -50px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+.sub2 {
+    height: 50%;
+    position: relative;
+}
+.sub2 .ph {
+    height: 90px;
+    width: 90px;
+    background-image: url(/Photos/ChatGPT\ Image\ Apr\ 25\,\ 2026\,\ 06_28_05\ PM.png);
+    background-size: cover;
+    border-radius: 50%;
+    position: absolute;
+    border: 1px solid;
+    left: 75px;
+    top: -64px;
+}
+.sub2 h3 {
+    position: absolute;
+    left: 66px;
+    top: 20px;
+}
+.sub2 h4 {
+    position: absolute;
+    left: 60px;
+    top: 45px;
+}
+.sub2 p {
+    position: absolute;
+    left: 53px;
+    top: 80px;
+}
+.three .bg3 {
+    height: 30%;
+    background-image: url(/Photos/pexels-jakubzerdzicki-34212916.jpg);
+    background-size: cover;
+    background-position: 0 -50px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+.sub3 {
+    height: 50%;
+    position: relative;
+}
+.sub3 .ph {
+    height: 90px;
+    width: 90px;
+    background-image: url(/Photos/ChatGPT\ Image\ Apr\ 25\,\ 2026\,\ 06_31_09\ PM.png);
+    background-size: cover;
+    border-radius: 50%;
+    position: absolute;
+    border: 1px solid;
+    left: 75px;
+    top: -64px;
+}
+.sub3 h3 {
+    position: absolute;
+    left: 73px;
+    top: 20px;
+}
+.sub3 h4 {
+    position: absolute;
+    left: 74px;
+    top: 45px;
+}
+.sub3 p {
+    position: absolute;
+    left: 56px;
+    top: 80px;
+}
+footer a {
+    margin: 31px;
+}
